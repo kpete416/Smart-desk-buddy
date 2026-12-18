@@ -23,6 +23,8 @@ A photoresistor (photocell) detects changes in surrounding light levels. The Ard
 
 Project Status - Completed
 
-Project Photos - 
-[Smart Desk Buddy](IMG_6255.jpeg), 
-[Smart Desk Buddy](IMG_6355.jpeg)
+Project Photos
+
+![Smart Desk Buddy](IMG_6255.jpeg)
+
+![Smart Desk Buddy](IMG_6355.jpeg)
