@@ -22,3 +22,7 @@ How It Works
 A photoresistor (photocell) detects changes in surrounding light levels. The Arduino processes the sensor readings and controls the desk buddy's behavior, displaying different expressions on the LCD. Users can interact with the desk buddy using buttons to switch between different emotional states. When light is no longer detected, the desk buddy enters sleep mode. A separate button activates the interactive mini-game.
 
 Project Status - Completed
+
+Project Photos - 
+[Smart Desk Buddy](IMG_6255.jpeg), 
+[Smart Desk Buddy](IMG_6355.jpeg)
