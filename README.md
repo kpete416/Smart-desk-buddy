@@ -11,15 +11,14 @@ Features
 4. Mini-Game: Includes an interactive game inspired by the offline Google Dinosaur game
    
 Technologies
--Arduino
--C++
--LCD Display
--Photoresistor (Photocell)
--Push Buttons
+1. Arduino
+2. C++
+3. LCD Display
+4. Photoresistor (Photocell)
+5. Push Buttons
 
 How It Works
 
 A photoresistor (photocell) detects changes in surrounding light levels. The Arduino processes the sensor readings and controls the desk buddy's behavior, displaying different expressions on the LCD. Users can interact with the desk buddy using buttons to switch between different emotional states. When light is no longer detected, the desk buddy enters sleep mode. A separate button activates the interactive mini-game.
 
-Project Status
-Completed
+Project Status - Completed
